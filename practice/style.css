@@ -1,0 +1,15 @@
+ h1{
+            color:red;
+
+        }
+        #para1{
+           font-size:25px;
+           background-color:pink;
+           color:yellow;
+           border: 20px solid blue;
+        }
+
+        .commonpara {
+            background-color:green;
+            color: #ffff;
+        }
